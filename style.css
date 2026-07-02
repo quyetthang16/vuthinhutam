@@ -1,0 +1,629 @@
+/* ===========================================
+            GOOGLE FONT & RESET
+=========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+
+  background: linear-gradient(135deg, #fff8fb, #ffe8ef);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+/* ===========================================
+                FLOATING HEARTS
+=========================================== */
+
+.hearts {
+  position: fixed;
+  inset: 0;
+
+  pointer-events: none;
+
+  overflow: hidden;
+
+  z-index: 0;
+}
+
+/* ===========================================
+                PAGE
+=========================================== */
+
+.page {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transform: scale(0.95);
+
+  transition: 0.5s;
+
+  padding: 20px;
+}
+
+.page.active {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* ===========================================
+                CARD
+=========================================== */
+
+.card {
+  width: 520px;
+
+  max-width: 95%;
+
+  background: white;
+
+  border-radius: 25px;
+
+  padding: 45px;
+
+  text-align: center;
+
+  box-shadow: 0 12px 40px rgba(255, 105, 180, 0.15);
+
+  position: relative;
+
+  z-index: 10;
+}
+
+/* ===========================================
+                LETTER
+=========================================== */
+
+.letter {
+  width: 130px;
+
+  height: 130px;
+
+  margin: auto;
+
+  border-radius: 50%;
+
+  background: #ffe5ef;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 70px;
+
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ===========================================
+                TITLES
+=========================================== */
+
+.card h1 {
+  margin-top: 25px;
+
+  color: #ff5b93;
+
+  font-size: 33px;
+
+  font-weight: 700;
+}
+
+.card h2 {
+  color: #ff5b93;
+
+  font-size: 30px;
+
+  margin-bottom: 30px;
+}
+
+.card p {
+  margin-top: 15px;
+
+  color: #666;
+
+  font-size: 17px;
+
+  line-height: 1.6;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+}
+
+/* ===========================================
+                BUTTON GROUP
+=========================================== */
+
+.btn-group {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  margin-top: 35px;
+}
+
+/* ===========================================
+                BUTTON
+=========================================== */
+
+.btn {
+  border: none;
+
+  cursor: pointer;
+
+  padding: 15px 38px;
+
+  border-radius: 50px;
+
+  color: white;
+
+  font-size: 17px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+
+  user-select: none;
+}
+
+.yes {
+  background: #ff6fa5;
+}
+
+.no {
+  background: #a9a9a9;
+
+  position: relative;
+}
+
+.next,
+.finish {
+  background: #ff6fa5;
+
+  margin-top: 30px;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.35);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* ===========================================
+                INPUT GROUP
+=========================================== */
+
+.input-group {
+  margin: 25px 0;
+
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #555;
+
+  font-weight: 500;
+}
+
+/* ===========================================
+            DATE & SELECT
+=========================================== */
+
+input[type="date"],
+select {
+  width: 100%;
+
+  padding: 15px;
+
+  border-radius: 15px;
+
+  border: 2px solid #ffd3e2;
+
+  outline: none;
+
+  font-size: 16px;
+
+  font-family: "Poppins", sans-serif;
+
+  transition: 0.3s;
+
+  background: white;
+}
+
+input[type="date"]:focus,
+select:focus {
+  border-color: #ff6fa5;
+
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.2);
+}
+
+/* ===========================================
+            FOOD GRID
+(chi tiết sẽ viết ở phần 2.2)
+=========================================== */
+
+.food-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+
+  margin-top: 30px;
+}
+
+.food-item {
+  position: relative;
+
+  cursor: pointer;
+}
+
+/* ===========================================
+            LETTER PAGE
+(chi tiết sẽ viết ở phần 2.2)
+=========================================== */
+
+.letter-card {
+  display: none;
+}
+
+/* ===========================================
+                ANIMATION
+=========================================== */
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+/* ===========================================
+            FOOD GRID
+=========================================== */
+
+.food-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+
+  margin: 30px 0;
+}
+
+.food-item {
+  background: #fff8fb;
+
+  border: 2px solid #ffd8e7;
+
+  border-radius: 20px;
+
+  padding: 25px 15px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  position: relative;
+
+  user-select: none;
+}
+
+.food-item:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 12px 25px rgba(255, 105, 180, 0.18);
+
+  border-color: #ff8ab8;
+}
+
+.food-item .emoji {
+  font-size: 42px;
+
+  margin-bottom: 12px;
+}
+
+.food-item p {
+  margin: 0;
+
+  color: #555;
+
+  font-size: 17px;
+
+  font-weight: 600;
+}
+
+/* ===========================================
+            TICK
+=========================================== */
+
+.check {
+  position: absolute;
+
+  top: 12px;
+
+  right: 12px;
+
+  width: 28px;
+
+  height: 28px;
+
+  border-radius: 50%;
+
+  background: #ff6fa5;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 15px;
+
+  opacity: 0;
+
+  transform: scale(0.5);
+
+  transition: 0.25s;
+}
+
+.food-item.selected {
+  background: #ffeaf2;
+
+  border-color: #ff6fa5;
+
+  transform: scale(1.05);
+}
+
+.food-item.selected .check {
+  opacity: 1;
+
+  transform: scale(1);
+}
+
+/* ===========================================
+            LETTER PAGE
+=========================================== */
+
+.letter-card {
+  width: 650px;
+
+  max-width: 95%;
+
+  background: white;
+
+  padding: 45px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 15px 40px rgba(255, 105, 180, 0.15);
+
+  text-align: center;
+
+  animation: showLetter 0.8s ease;
+}
+
+.letter-card h1 {
+  color: #ff5b93;
+
+  margin-bottom: 30px;
+}
+
+.summary {
+  text-align: left;
+
+  background: #fff8fb;
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  margin: 25px 0;
+}
+
+.summary p {
+  margin: 12px 0;
+
+  color: #555;
+
+  font-size: 17px;
+}
+
+.summary strong {
+  color: #ff5b93;
+}
+
+#summaryFood {
+  margin-top: 10px;
+
+  padding-left: 20px;
+}
+
+#summaryFood li {
+  margin: 8px 0;
+
+  color: #666;
+}
+
+/* ===========================================
+            LOVE MESSAGE
+=========================================== */
+
+.love-message {
+  margin-top: 30px;
+
+  color: #666;
+
+  line-height: 1.8;
+
+  font-size: 18px;
+
+  font-style: italic;
+}
+
+/* ===========================================
+            HEART ANIMATION
+=========================================== */
+
+.heart {
+  position: absolute;
+
+  bottom: -50px;
+
+  color: #ff7aa9;
+
+  animation: fly linear forwards;
+
+  opacity: 0.8;
+}
+
+/* ===========================================
+            SCROLLBAR
+=========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffb4cf;
+
+  border-radius: 10px;
+}
+
+/* ===========================================
+            KEYFRAMES
+=========================================== */
+
+@keyframes fly {
+  from {
+    transform: translateY(0) scale(0.5);
+
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(-110vh) scale(1.4) rotate(360deg);
+
+    opacity: 0;
+  }
+}
+
+@keyframes showLetter {
+  from {
+    opacity: 0;
+
+    transform: scale(0.8) translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ===========================================
+            RESPONSIVE
+=========================================== */
+
+@media (max-width: 768px) {
+  .card {
+    padding: 30px 22px;
+  }
+
+  .card h1 {
+    font-size: 28px;
+  }
+
+  .card h2 {
+    font-size: 26px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .btn-group {
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .letter {
+    width: 100px;
+
+    height: 100px;
+
+    font-size: 55px;
+  }
+
+  .card h1 {
+    font-size: 24px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+
+  .summary {
+    padding: 18px;
+  }
+}
