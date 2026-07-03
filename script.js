@@ -234,9 +234,7 @@ finishBtn.addEventListener("click", () => {
 
   showPage(page4);
 
-  setTimeout(() => {
-    page4.classList.add("active");
-  }, 50);
+  letterAnimation(); // THÊM DÒNG NÀY
 });
 
 // ==========================================

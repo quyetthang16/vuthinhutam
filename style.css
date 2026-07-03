@@ -302,7 +302,8 @@ select:focus {
 =========================================== */
 
 .letter-card {
-  display: none;
+  opacity: 0;
+  transform: translateY(30px);
 }
 
 /* ===========================================
